@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WalkOff Privacy Policy</title>
+  <link rel="canonical" href="https://walkoff.4ftechs.com/privacy.html">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F5F0;
+      --card: #FFFFFF;
+      --ink: #141917;
+      --muted: #525B56;
+      --green: #0E3B2C;
+      --hairline: rgba(20, 25, 23, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D110F;
+        --card: #151B18;
+        --ink: #EDEAE2;
+        --muted: #A3ACA7;
+        --green: #3D9970;
+        --hairline: rgba(237, 234, 226, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 2rem;
+    }
+    header a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    header a:hover, header a:focus-visible { color: var(--green); text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 1.5rem 1.65rem;
+    }
+    h1 { margin: 0 0 0.35rem; line-height: 1.2; font-size: 1.75rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.08rem; color: var(--green); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.25rem; }
+    a { color: var(--green); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./">&larr; WalkOff Home</a>
+      <a href="./support.html">Support</a>
+    </header>
+
+    <main class="card">
+      <h1>WalkOff Privacy Policy</h1>
+      <p class="meta">Effective Date: 2026-11-27 &middot; Support: <a href="mailto:support@4ftechs.com">support@4ftechs.com</a></p>
+      <p>WalkOff is built to keep your golf round private. We do not require an account, we do not include analytics or advertising trackers, and we do not operate a user database.</p>
+
+      <h2>1. Data Stored on Your Devices Only</h2>
+      <ul>
+        <li><strong>Scorecards &amp; Shot Distances:</strong> Stored locally on your iPhone and Apple Watch and synced only between your paired devices using Apple WatchConnectivity.</li>
+        <li><strong>Location:</strong> Read on-device when you measure a shot distance, assign an auto-detected stroke to a hole, or enable optional Course Arrival Prompts. No location history is uploaded.</li>
+        <li><strong>Motion &amp; Pedometer:</strong> Wrist motion for optional Automatic Stroke Detection (Beta, off by default) is processed locally on Apple Watch. Raw sensor waveforms never leave your devices.</li>
+        <li><strong>HealthKit:</strong> Heart rate, active energy, and walking distance are displayed live during your round and saved as a Golf workout in Apple Health. Health data is never uploaded, shared, or used for advertising.</li>
+      </ul>
+
+      <h2>2. Course Data &amp; OpenStreetMap Attribution</h2>
+      <p>Course index and geometry data are derived from OpenStreetMap (ODbL 1.0) and OpenGolfAPI. Optional regional shard fetches request only static shard identifiers with no user or device identifiers.</p>
+
+      <h2>3. Voluntary Round Diagnostics</h2>
+      <p><strong>Export Round Diagnostics</strong> never sends anything automatically. It exports anonymous summary counters only when you explicitly invoke the iOS share sheet.</p>
+
+      <h2>4. Contact</h2>
+      <p>For support or OpenStreetMap ODbL derived-database inquiries, please email <a href="mailto:support@4ftechs.com">support@4ftechs.com</a>.</p>
+    </main>
+  </div>
+</body>
+</html>

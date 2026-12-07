@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WalkOff Support</title>
+  <link rel="canonical" href="https://walkoff.4ftechs.com/support.html">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F5F0;
+      --card: #FFFFFF;
+      --ink: #141917;
+      --muted: #525B56;
+      --green: #0E3B2C;
+      --hairline: rgba(20, 25, 23, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D110F;
+        --card: #151B18;
+        --ink: #EDEAE2;
+        --muted: #A3ACA7;
+        --green: #3D9970;
+        --hairline: rgba(237, 234, 226, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      margin-bottom: 2rem;
+    }
+    header a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    header a:hover, header a:focus-visible { color: var(--green); text-decoration: underline; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 1.5rem 1.65rem;
+    }
+    h1 { margin: 0 0 0.45rem; line-height: 1.2; font-size: 1.75rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.08rem; color: var(--green); }
+    a { color: var(--green); }
+    li + li { margin-top: 0.45rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./">&larr; WalkOff Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </header>
+
+    <main class="card">
+      <h1>WalkOff Support</h1>
+      <p>WalkOff is a distraction-free Apple Watch &amp; iPhone golf scorecard and real-distance tracker with zero subscriptions or accounts.</p>
+
+      <h2>Quick Start</h2>
+      <ul>
+        <li><strong>Score on Apple Watch:</strong> Start 18 or 9 holes right from your wrist. Use large outdoor-legible buttons for +1 Stroke, +1 Putt, Undo, and Mark Shot.</li>
+        <li><strong>Measure Your Clubs:</strong> Mark where you hit a shot and walk to your ball to record real on-course distances per club (P20 / P50 / P90).</li>
+        <li><strong>Preview Sample Round (Off-Course Demo):</strong> Open <strong>Preferences (gear icon) &rarr; Preview Sample Round</strong> on iPhone to inspect a read-only 18-hole round, hole splits, and share card anytime.</li>
+        <li><strong>Optional Beta Features (Off by Default):</strong> Turn on Automatic Stroke Detection (Beta) or Course Arrival Prompt in Preferences anytime. Manual scoring always takes priority.</li>
+      </ul>
+
+      <h2>Troubleshooting &amp; FAQ</h2>
+      <ul>
+        <li><strong>Watch / iPhone Sync, Live Activities &amp; Smart Stack:</strong> Keep both devices paired with Bluetooth enabled; rounds sync automatically over WatchConnectivity. Active hole progress refreshes on the iPhone Lock Screen Live Activity and Apple Watch Smart Stack.</li>
+        <li><strong>Automatic Stroke Detection (Beta) &amp; No-Green Fallback:</strong> Automatic detection is off by default and runs only during an active golf workout. On courses without mapped green polygons, WalkOff counts full swings only so putts remain cleanly manual. Any manual tap locks the hole and overrides automatic guesses.</li>
+        <li><strong>Offline 25-Country Courses &amp; Local Par Edits:</strong> WalkOff includes an on-device offline course index across 25 countries. Editing any hole's Par on the scorecard is automatically remembered on your device for future rounds at that course; email <a href="mailto:support@4ftechs.com">support@4ftechs.com</a> with course corrections for future updates.</li>
+        <li><strong>Zero Accounts &amp; Data Backup:</strong> All scorecards, club yardages, and local course edits live strictly on your own devices with no server account. Back up your iPhone via iCloud or Finder before uninstalling or switching devices.</li>
+        <li><strong>Support Response Targets:</strong> Emails to <a href="mailto:support@4ftechs.com">support@4ftechs.com</a> are answered within <strong>24 hours</strong> for crashes or scorecard data issues, <strong>48 hours</strong> for Apple Watch sensor or round diagnostics reports, and <strong>72 hours</strong> for course data, localization, or feature suggestions.</li>
+      </ul>
+
+      <h2>External Beta, Diagnostics &amp; Founding Golfer Feedback</h2>
+      <p>To share anonymous round telemetry from a round, open <strong>Preferences &rarr; Export Round Diagnostics</strong> on iPhone and send the JSON file (which never includes raw 100 Hz motion waveforms) to <a href="mailto:support@4ftechs.com">support@4ftechs.com</a>.</p>
+      <p><strong>Founding Golfer Feedback Program:</strong> Golfers who email actionable product feedback—such as reproducible bug reports with Round Diagnostics JSON, adopted UX improvements, or verified course / native-language translation corrections—to <a href="mailto:support@4ftechs.com">support@4ftechs.com</a> can be credited in Release Notes / About and receive upcoming v1.1 Pro rewards via official Apple Offer Codes. Feedback rewards apply strictly to emailed product and bug contributions and are never connected to App Store ratings or reviews.</p>
+
+      <h2>Data Sources &amp; Contact</h2>
+      <p>Course index and geometry data are derived from OpenStreetMap (ODbL 1.0) and OpenGolfAPI. Support email: <a href="mailto:support@4ftechs.com">support@4ftechs.com</a>.</p>
+    </main>
+  </div>
+</body>
+</html>
